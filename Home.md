@@ -1,6 +1,6 @@
 Diagramas:
 
-[Diagrama-Uml](diagrama-uml)
+* [Diagrama-Uml](diagrama-uml)
 
-[Funcionamiento de Estructuras](estructuras)
+* [Funcionamiento de Estructuras](estructuras)
 
