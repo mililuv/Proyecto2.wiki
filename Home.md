@@ -1,3 +1,4 @@
 Diagramas:
 
-[diagrama de clases] (Diagrama de Clases)
+[Diagrama-Uml](diagrama-uml)
+
